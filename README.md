@@ -9,8 +9,9 @@
 ---
 
 ### ⭐ Recent Projects
-
 | Project                                               | Description                                                                                                                                 | Tech   |
 | ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
 | **[ECLYPSE](https://github.com/eclypse-org/eclypse)** | An Edge-Cloud python platform for simulated (and emulated) runtime environments                                                             | Python |
-| **[dGLBF](https://github.com/di-unipi-socc/dglbf)**   | Declarative implementation of [guaranteed Latency Based Forwarding](https://link.springer.com/article/10.1007/s10922-022-09718-9) approach. | Prolog |
+| **[FLYPSE](https://github.com/eclypse-org/flypse)**   | Federated learning emulation on the cloud-edge continuum, built on ECLYPSE                                                                  | Python |
+| **[dGLBF](https://github.com/di-unipi-socc/dglbf)**   | Declarative implementation of [guaranteed Latency Based Forwarding](https://link.springer.com/article/10.1007/s10922-022-09718-9) approach  | Prolog |
+
